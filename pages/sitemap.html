@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mappa del Sito - KontextLora.Guide</title>
+    <meta name="description" content="Mappa completa di KontextLora.Guide. Trova facilmente tutti i giochi, articoli del blog e pagine informative del nostro sito.">
+    <meta name="keywords" content="sitemap, mappa sito, navigazione, giochi online, categorie giochi, blog gaming, KontextLora.Guide">
+    <meta name="author" content="KontextLora.Guide">
+    <link rel="canonical" href="https://kontextlora.guide/pages/sitemap.html">
+    
+    <link rel="icon" type="image/x-icon" href="/assets/images/favicon.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/style.css">
+
+    <style>
+        .sitemap-section {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 15px;
+            margin: 1.5rem 0;
+            box-shadow: var(--shadow);
+        }
+
+        .sitemap-section h2 {
+            color: var(--primary-color);
+            margin-bottom: 1.5rem;
+            font-size: 1.6rem;
+            border-bottom: 2px solid var(--secondary-color);
+            padding-bottom: 0.5rem;
+        }
+
+        .sitemap-section h3 {
+            color: var(--secondary-color);
+            margin: 1.5rem 0 1rem;
+            font-size: 1.3rem;
+        }
+
+        .sitemap-links {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1rem;
+            margin: 1rem 0;
+        }
+
+        .sitemap-links.single-column {
+            grid-template-columns: 1fr;
+        }
+
+        .sitemap-link {
+            display: flex;
+            align-items: center;
+            padding: 0.8rem 1rem;
+            background: var(--light-gray);
+            border-radius: 8px;
+            text-decoration: none;
+            color: var(--text-color);
+            transition: all 0.3s ease;
+            border-left: 3px solid var(--secondary-color);
+        }
+
+        .sitemap-link:hover {
+            background: var(--secondary-color);
+            color: var(--white);
+            transform: translateX(5px);
+        }
+
+        .sitemap-icon {
+            margin-right: 0.8rem;
+            font-size: 1.2rem;
+            min-width: 20px;
+        }
+
+        .sitemap-stats {
+            background: linear-gradient(135deg, var(--secondary-color), var(--accent-color));
+            color: var(--white);
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+            margin: 2rem 0;
+            box-shadow: var(--shadow);
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .stat-item {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 1rem;
+            border-radius: 10px;
+            backdrop-filter: blur(10px);
+        }
+
+        .stat-number {
+            font-size: 2rem;
+            font-weight: bold;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        .breadcrumb-sitemap {
+            background: var(--white);
+            padding: 1rem 1.5rem;
+            border-radius: 10px;
+            margin-bottom: 2rem;
+            box-shadow: var(--shadow);
+        }
+
+        .search-box {
+            background: var(--white);
+            padding: 1.5rem;
+            border-radius: 15px;
+            margin-bottom: 2rem;
+            box-shadow: var(--shadow);
+            text-align: center;
+        }
+
+        .search-input {
+            width: 100%;
+            max-width: 500px;
+            padding: 1rem;
+            border: 2px solid var(--border-color);
+            border-radius: 25px;
+            font-size: 1rem;
+            outline: none;
+            transition: border-color 0.3s ease;
+        }
+
+        .search-input:focus {
+            border-color: var(--secondary-color);
+        }
+
+        @media (max-width: 768px) {
+            .sitemap-links {
+                grid-template-columns: 1fr;
+            }
+            
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <a href="/" class="logo">Kontext<span>Lora</span>.Guide</a>
+            <ul class="nav-menu">
+                <li><a href="/">Home</a></li>
+                <li><a href="/giochi/">Giochi</a></li>
+                <li><a href="/blog/">Blog</a></li>
+                <li><a href="/pages/chi-siamo.html">Chi Siamo</a></li>
+                <li><a href="/pages/contatti.html">Contatti</a></li>
+            </ul>
+            <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="page-content">
+            <div class="breadcrumb-sitemap">
+                <a href="/">Home</a>
+                <span>›</span>
+                <span>Mappa del Sito</span>
+            </div>
+
+            <header class="page-header">
+                <h1>Mappa del Sito</h1>
+                <p class="lead">Naviga facilmente attraverso tutti i contenuti di KontextLora.Guide</p>
+                <p>Trova rapidamente giochi, guide, articoli del blog e informazioni su di noi.</p>
+            </header>
+
+            <div class="search-box">
+                <input type="text" class="search-input" id="sitemapSearch" placeholder="🔍 Cerca una pagina specifica..." onkeyup="filterSitemap()">
+                <p style="margin-top: 0.5rem; color: #666; font-size: 0.9rem;">Digita per filtrare i contenuti in tempo reale</p>
+            </div>
+
+            <div class="sitemap-stats">
+                <h2 style="margin-bottom: 0.5rem; color: white;">Statistiche del Sito</h2>
+                <p>Scopri la ricchezza dei contenuti disponibili</p>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <span class="stat-number">8</span>
+                        <span>Giochi Disponibili</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">3</span>
+                        <span>Categorie Gaming</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">6</span>
+                        <span>Articoli Blog</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">6</span>
+                        <span>Pagine Legali</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-sections">
+                <!-- Pagine Principali -->
+                <section class="sitemap-section" data-category="main">
+                    <h2>🏠 Pagine Principali</h2>
+                    <div class="sitemap-links">
+                        <a href="/" class="sitemap-link">
+                            <span class="sitemap-icon">🏠</span>
+                            <div>
+                                <strong>Homepage</strong>
+                                <br><small>Pagina principale con i giochi in evidenza</small>
+                            </div>
+                        </a>
+                        <a href="/giochi/" class="sitemap-link">
+                            <span class="sitemap-icon">🎮</span>
+                            <div>
+                                <strong>Tutti i Giochi</strong>
+                                <br><small>Raccolta completa dei giochi disponibili</small>
+                            </div>
+                        </a>
+                        <a href="/blog/" class="sitemap-link">
+                            <span class="sitemap-icon">📝</span>
+                            <div>
+                                <strong>Blog Gaming</strong>
+                                <br><small>Articoli, guide e notizie sui giochi</small>
+                            </div>
+                        </a>
+                    </div>
+                </section>
+
+                <!-- Categorie Giochi -->
+                <section class="sitemap-section" data-category="games">
+                    <h2>🎯 Giochi per Categoria</h2>
+                    
+                    <h3>⚡ Giochi di Azione</h3>
+                    <div class="sitemap-links">
+                        <a href="/giochi/azione/flappy.html" class="sitemap-link">
+                            <span class="sitemap-icon">🕊️</span>
+                            <div>
+                                <strong>Flappy</strong>
+                                <br><small>Classico gioco di volo con ostacoli</small>
+                            </div>
+                        </a>
+                        <a href="/giochi/azione/city-smash-tank.html" class="sitemap-link">
+                            <span class="sitemap-icon">🚁</span>
+                            <div>
+                                <strong>City Smash Tank</strong>
+                                <br><small>Azione e distruzione urbana</small>
+                            </div>
+                        </a>
+                        <a href="/giochi/azione/toid-blaster.html" class="sitemap-link">
+                            <span class="sitemap-icon">🔫</span>
+                            <div>
+                                <strong>Toid Blaster</strong>
+                                <br><small>Sparatutto spaziale arcade</small>
+                            </div>
+                        </a>
+                        <a href="/giochi/azione/air-attack.html" class="sitemap-link">
+                            <span class="sitemap-icon">✈️</span>
+                            <div>
+                                <strong>Air Attack</strong>
+                                <br><small>Combattimento aereo emozionante</small>
+                            </div>
+                        </a>
+                        <a href="/giochi/azione/brawlers-arena-battle-stars.html" class="sitemap-link">
+                            <span class="sitemap-icon">⭐</span>
+                            <div>
+                                <strong>Brawlers Arena Battle Stars</strong>
+                                <br><small>Arena di combattimento multiplayer</small>
+                            </div>
+                        </a>
+                        <a href="/giochi/azione/battle-shot-elite.html" class="sitemap-link">
+                            <span class="sitemap-icon">🎯</span>
+                            <div>
+                                <strong>Battle Shot Elite</strong>
+                                <br><small>Sparatutto tattico avanzato</small>
+                            </div>
+                        </a>
+                    </div>
+
+                    <h3>🧩 Giochi Puzzle</h3>
+                    <div class="sitemap-links">
+                        <a href="/giochi/puzzle/my-tiny-land.html" class="sitemap-link">
+                            <span class="sitemap-icon">🏞️</span>
+                            <div>
+                                <strong>My Tiny Land</strong>
+                                <br><small>Costruisci il tuo piccolo mondo</small>
+                            </div>
+                        </a>
+                        <a href="/giochi/puzzle/jelly-cute-rush.html" class="sitemap-link">
+                            <span class="sitemap-icon">🍯</span>
+                            <div>
+                                <strong>Jelly Cute Rush</strong>
+                                <br><small>Puzzle colorato e divertente</small>
+                            </div>
+                        </a>
+                    </div>
+
+                    <h3>🗺️ Giochi Avventura</h3>
+                    <div class="sitemap-links">
+                        <a href="/giochi/avventura/squid-escape-game.html" class="sitemap-link">
+                            <span class="sitemap-icon">🦑</span>
+                            <div>
+                                <strong>Squid Escape Game</strong>
+                                <br><small>Avventura di fuga emozionante</small>
+                            </div>
+                        </a>
+                        <a href="/giochi/avventura/dog-and-cat-sweet.html" class="sitemap-link">
+                            <span class="sitemap-icon">🐱</span>
+                            <div>
+                                <strong>Dog and Cat Sweet</strong>
+                                <br><small>Dolce avventura con animali</small>
+                            </div>
+                        </a>
+                    </div>
+
+                    <h3>⚽ Giochi Sport</h3>
+                    <div class="sitemap-links">
+                        <div class="sitemap-link" style="opacity: 0.6; cursor: default;">
+                            <span class="sitemap-icon">🚧</span>
+                            <div>
+                                <strong>In Arrivo</strong>
+                                <br><small>Nuovi giochi sportivi presto disponibili</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h3>🧠 Giochi Strategia</h3>
+                    <div class="sitemap-links">
+                        <div class="sitemap-link" style="opacity: 0.6; cursor: default;">
+                            <span class="sitemap-icon">🚧</span>
+                            <div>
+                                <strong>In Arrivo</strong>
+                                <br><small>Nuovi giochi di strategia presto disponibili</small>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Articoli Blog -->
+                <section class="sitemap-section" data-category="blog">
+                    <h2>📚 Articoli del Blog</h2>
+                    <div class="sitemap-links">
+                        <a href="/blog/migliori-giochi-browser-2024.html" class="sitemap-link">
+                            <span class="sitemap-icon">🏆</span>
+                            <div>
+                                <strong>I Migliori Giochi Browser del 2024</strong>
+                                <br><small>La nostra selezione dei giochi online più popolari</small>
+                            </div>
+                        </a>
+                        <a href="/blog/scegliere-gioco-perfetto.html" class="sitemap-link">
+                            <span class="sitemap-icon">🎯</span>
+                            <div>
+                                <strong>Come Scegliere il Gioco Perfetto</strong>
+                                <br><small>Guida per trovare il gioco ideale per te</small>
+                            </div>
+                        </a>
+                        <a href="/blog/storia-giochi-online.html" class="sitemap-link">
+                            <span class="sitemap-icon">🕰️</span>
+                            <div>
+                                <strong>La Storia dei Giochi Online</strong>
+                                <br><small>Evoluzione del gaming nel browser</small>
+                            </div>
+                        </a>
+                        <a href="/blog/giochi-educativi-divertimento-apprendimento.html" class="sitemap-link">
+                            <span class="sitemap-icon">🎓</span>
+                            <div>
+                                <strong>Giochi Educativi: Divertimento e Apprendimento</strong>
+                                <br><small>Imparare giocando: i migliori giochi educativi</small>
+                            </div>
+                        </a>
+                        <a href="/blog/sicurezza-online-giocare-responsabile.html" class="sitemap-link">
+                            <span class="sitemap-icon">🛡️</span>
+                            <div>
+                                <strong>Sicurezza Online: Giocare in Modo Responsabile</strong>
+                                <br><small>Consigli per un gaming sicuro e consapevole</small>
+                            </div>
+                        </a>
+                        <a href="/blog/classici-non-passano-mai-moda.html" class="sitemap-link">
+                            <span class="sitemap-icon">👾</span>
+                            <div>
+                                <strong>I Classici che Non Passano Mai di Moda</strong>
+                                <br><small>Giochi intramontabili sempre attuali</small>
+                            </div>
+                        </a>
+                    </div>
+                </section>
+
+                <!-- Pagine Informative -->
+                <section class="sitemap-section" data-category="info">
+                    <h2>ℹ️ Informazioni e Contatti</h2>
+                    <div class="sitemap-links">
+                        <a href="/pages/chi-siamo.html" class="sitemap-link">
+                            <span class="sitemap-icon">👥</span>
+                            <div>
+                                <strong>Chi Siamo</strong>
+                                <br><small>La storia e la missione di KontextLora.Guide</small>
+                            </div>
+                        </a>
+                        <a href="/pages/contatti.html" class="sitemap-link">
+                            <span class="sitemap-icon">📧</span>
+                            <div>
+                                <strong>Contatti</strong>
+                                <br><small>Come raggiungerci per supporto e collaborazioni</small>
+                            </div>
+                        </a>
+                        <a href="/pages/sitemap.html" class="sitemap-link">
+                            <span class="sitemap-icon">🗺️</span>
+                            <div>
+                                <strong>Mappa del Sito</strong>
+                                <br><small>Questa pagina - navigazione completa del sito</small>
+                            </div>
+                        </a>
+                    </div>
+                </section>
+
+                <!-- Pagine Legali -->
+                <section class="sitemap-section" data-category="legal">
+                    <h2>⚖️ Documentazione Legale</h2>
+                    <p style="margin-bottom: 1.5rem; color: #666;">Informazioni legali e sulla privacy, conformi alle normative GDPR e italiane</p>
+                    <div class="sitemap-links">
+                        <a href="/pages/privacy-policy.html" class="sitemap-link">
+                            <span class="sitemap-icon">🔒</span>
+                            <div>
+                                <strong>Privacy Policy</strong>
+                                <br><small>Come trattiamo e proteggiamo i tuoi dati personali</small>
+                            </div>
+                        </a>
+                        <a href="/pages/terms-of-service.html" class="sitemap-link">
+                            <span class="sitemap-icon">📋</span>
+                            <div>
+                                <strong>Termini di Servizio</strong>
+                                <br><small>Condizioni d'uso del sito e regole per gli utenti</small>
+                            </div>
+                        </a>
+                        <a href="/pages/cookie-policy.html" class="sitemap-link">
+                            <span class="sitemap-icon">🍪</span>
+                            <div>
+                                <strong>Cookie Policy</strong>
+                                <br><small>Informazioni sui cookie utilizzati e gestione preferenze</small>
+                            </div>
+                        </a>
+                        <a href="/pages/disclaimer.html" class="sitemap-link">
+                            <span class="sitemap-icon">⚠️</span>
+                            <div>
+                                <strong>Disclaimer</strong>
+                                <br><small>Limitazioni di responsabilità e avvertenze legali</small>
+                            </div>
+                        </a>
+                    </div>
+                </section>
+
+                <!-- Sezione Aiuto Navigazione -->
+                <section class="sitemap-section" data-category="help">
+                    <h2>🧭 Aiuto alla Navigazione</h2>
+                    <div class="sitemap-links single-column">
+                        <div class="sitemap-link" style="background: linear-gradient(135deg, var(--secondary-color), var(--accent-color)); color: white;">
+                            <span class="sitemap-icon">💡</span>
+                            <div>
+                                <strong>Suggerimento</strong>
+                                <br><small>Utilizza la barra di ricerca qui sopra per trovare rapidamente quello che cerchi. Puoi cercare per nome del gioco, categoria o argomento.</small>
+                            </div>
+                        </div>
+                        <div class="sitemap-link" style="background: var(--accent-color); color: var(--primary-color);">
+                            <span class="sitemap-icon">📱</span>
+                            <div>
+                                <strong>Mobile Friendly</strong>
+                                <br><small>Tutte le pagine sono ottimizzate per dispositivi mobili. Puoi giocare e navigare comodamente da smartphone e tablet.</small>
+                            </div>
+                        </div>
+                        <div class="sitemap-link">
+                            <span class="sitemap-icon">🆕</span>
+                            <div>
+                                <strong>Aggiornamenti Frequenti</strong>
+                                <br><small>Aggiungiamo regolarmente nuovi giochi e contenuti. Torna spesso per scoprire le novità!</small>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Footer informativo -->
+                <section class="sitemap-section">
+                    <h2>📊 Informazioni Aggiuntive</h2>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem;">
+                        <div style="background: var(--light-gray); padding: 1.5rem; border-radius: 10px;">
+                            <h4 style="color: var(--primary-color); margin-bottom: 1rem;">🕐 Ultimo Aggiornamento</h4>
+                            <p>Gennaio 2024</p>
+                            <small>Questa sitemap viene aggiornata automaticamente ad ogni modifica del sito.</small>
+                        </div>
+                        <div style="background: var(--light-gray); padding: 1.5rem; border-radius: 10px;">
+                            <h4 style="color: var(--primary-color); margin-bottom: 1rem;">🌐 Lingue Supportate</h4>
+                            <p>Italiano (principale)</p>
+                            <small>Tutti i contenuti sono in italiano, ottimizzati per il pubblico italiano.</small>
+                        </div>
+                        <div style="background: var(--light-gray); padding: 1.5rem; border-radius: 10px;">
+                            <h4 style="color: var(--primary-color); margin-bottom: 1rem;">🔄 Frequenza Aggiornamenti</h4>
+                            <p>Settimanale</p>
+                            <small>Nuovi giochi e contenuti vengono aggiunti regolarmente.</small>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>KontextLora.Guide</h3>
+                    <p>La tua destinazione per i migliori giochi online gratuiti in italiano. Divertimento garantito per tutte le età!</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Categorie</h3>
+                    <a href="/giochi/azione/">Giochi di Azione</a>
+                    <a href="/giochi/puzzle/">Giochi Puzzle</a>
+                    <a href="/giochi/avventura/">Giochi Avventura</a>
+                    <a href="/giochi/sport/">Giochi Sport</a>
+                    <a href="/giochi/strategia/">Giochi Strategia</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Informazioni</h3>
+                    <a href="/pages/chi-siamo.html">Chi Siamo</a>
+                    <a href="/pages/contatti.html">Contatti</a>
+                    <a href="/blog/">Blog</a>
+                    <a href="/pages/sitemap.html">Mappa del Sito</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Legale</h3>
+                    <a href="/pages/privacy-policy.html">Privacy Policy</a>
+                    <a href="/pages/terms-of-service.html">Termini di Servizio</a>
+                    <a href="/pages/cookie-policy.html">Cookie Policy</a>
+                    <a href="/pages/disclaimer.html">Disclaimer</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 KontextLora.Guide. Tutti i diritti riservati. | Giochi online gratuiti in italiano</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+    <script>
+        // Funzione di ricerca nella sitemap
+        function filterSitemap() {
+            const searchTerm = document.getElementById('sitemapSearch').value.toLowerCase();
+            const sitemapLinks = document.querySelectorAll('.sitemap-link');
+            const sections = document.querySelectorAll('.sitemap-section');
+            
+            // Se non c'è termine di ricerca, mostra tutto
+            if (searchTerm === '') {
+                sitemapLinks.forEach(link => {
+                    link.style.display = 'flex';
+                });
+                sections.forEach(section => {
+                    section.style.display = 'block';
+                });
+                return;
+            }
+            
+            // Nascondi tutto inizialmente
+            sections.forEach(section => {
+                let hasVisibleLinks = false;
+                const links = section.querySelectorAll('.sitemap-link');
+                
+                links.forEach(link => {
+                    const text = link.textContent.toLowerCase();
+                    if (text.includes(searchTerm)) {
+                        link.style.display = 'flex';
+                        hasVisibleLinks = true;
+                    } else {
+                        link.style.display = 'none';
+                    }
+                });
+                
+                // Mostra la sezione solo se ha link visibili
+                section.style.display = hasVisibleLinks ? 'block' : 'none';
+            });
+        }
+        
+        // Evidenzia il termine di ricerca
+        document.getElementById('sitemapSearch').addEventListener('input', function() {
+            const searchTerm = this.value.toLowerCase();
+            const sitemapLinks = document.querySelectorAll('.sitemap-link');
+            
+            sitemapLinks.forEach(link => {
+                // Rimuovi evidenziazioni precedenti
+                link.innerHTML = link.innerHTML.replace(/<mark>/g, '').replace(/<\/mark>/g, '');
+                
+                if (searchTerm && link.style.display !== 'none') {
+                    const text = link.innerHTML;
+                    const regex = new RegExp(`(${searchTerm})`, 'gi');
+                    link.innerHTML = text.replace(regex, '<mark style="background: var(--accent-color); padding: 2px 4px; border-radius: 3px;">$1</mark>');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
